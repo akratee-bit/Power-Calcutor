@@ -1,0 +1,6 @@
+n = int(input("Enter the number you want to find the power"))
+exp = int(input("What is your base?"))
+result = 1
+for _ in range(exp):
+    result = result*n
+    print(result)
